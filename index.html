@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meet Agrawal — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Hf6Y3z0Yb6m9p2w1+o8x..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Meta / SEO -->
+  <meta name="description" content="Meet Agrawal — Full-Stack MERN Developer. Portfolio with projects, skills, experience and contact." />
+</head>
+<body>
+
+  <!-- Fixed Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">Meet Agrawal</a>
+
+      <nav id="main-nav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#hero" data-target="hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" data-target="about" class="nav-link">About</a></li>
+          <li><a href="#skills" data-target="skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" data-target="projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" data-target="experience" class="nav-link">Education</a></li>
+          <li><a href="#achievements" data-target="achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" data-target="contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="name">Meet Agrawal</h1>
+          <p class="role">Full-Stack MERN Developer</p>
+          <p class="tagline">I build scalable, performant web applications with a focus on clean code and great UX.</p>
+
+          <div class="cta-group">
+            <a href="#projects" class="btn primary">View My Work</a>
+            <a href="/mnt/data/my_RESUME1.pdf" class="btn outline" download>Download Resume</a>
+          </div>
+
+          <ul class="quick-contact">
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+917874510710">+91-7874510710</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:22ucc125@lnmiit.ac.in">22ucc125@lnmiit.ac.in</a></li>
+            <li><i class="fa-brands fa-github"></i> <a href="https://github.com/meet20074" target="_blank" rel="noopener">github.com/meet20074</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <!-- Simple info card -->
+          <div class="info-card">
+            <h3>Quick Facts</h3>
+            <dl>
+              <dt>Location</dt><dd>Vadodara, Gujarat, India</dd>
+              <dt>Education</dt><dd>B.Tech. - CCE, LNM Institute of Information Technology (2022–2026), CGPA: 8.06</dd>
+              <dt>LeetCode</dt><dd>Global Contest — Top 8.1% · 500+ problems solved</dd>
+            </dl>
+            <div class="socials">
+              <a href="https://www.linkedin.com/in/meet-agrawal-bb5350292" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://github.com/meet20074" target="_blank" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              I am a Full-Stack MERN Developer with solid expertise in building end-to-end web applications using MongoDB,
+              Express.js, React, and Node.js. I have a strong background in data structures and algorithms, and I focus on clean
+              code, performance optimization, and scalable architecture. I build RESTful APIs, authentication flows, and deployment
+              workflows — and I enjoy applying algorithmic problem solving to backend logic and real-world systems in MERN projects.
+            </p>
+            <ul class="bullets">
+              <li>Core Skills: HTML5, ReactJS, MongoDB, JavaScript, Express.js, NodeJS, Tailwind CSS</li>
+              <li>Strong with DSA, OOP, REST APIs, and scalable application design</li>
+              <li>Passionate about building accessible, responsive UIs and production-ready backends</li>
+            </ul>
+          </div>
+
+          <div class="profile-meta">
+            <table>
+              <tr><th>Phone</th><td><a href="tel:+917874510710">+91-7874510710</a></td></tr>
+              <tr><th>Email</th><td><a href="mailto:22ucc125@lnmiit.ac.in">22ucc125@lnmiit.ac.in</a></td></tr>
+              <tr><th>DOB</th><td>20 Jul, 2004</td></tr>
+              <tr><th>Languages</th><td>Hindi, English</td></tr>
+              <tr><th>Interests</th><td>Cricket, Table Tennis, Cinema</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h4>Programming Languages</h4>
+            <div class="pills">
+              <span class="pill">JavaScript (ES6+)</span>
+              <span class="pill">C++</span>
+              <span class="pill">HTML5</span>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h4>Frameworks & Libraries</h4>
+            <div class="pills">
+              <span class="pill">ReactJS</span>
+              <span class="pill">Express.js</span>
+              <span class="pill">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h4>Databases & Tools</h4>
+            <div class="pills">
+              <span class="pill">MongoDB</span>
+              <span class="pill">Git / GitHub</span>
+              <span class="pill">REST API</span>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <h4>Other Expertise</h4>
+            <div class="pills">
+              <span class="pill">DSA</span>
+              <span class="pill">OOP</span>
+              <span class="pill">Authentication</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-bars">
+          <h4>Representative Proficiency</h4>
+          <div class="bar">
+            <label>React</label>
+            <div class="progress"><span style="--pct:88%"></span></div>
+          </div>
+          <div class="bar">
+            <label>Node / Express</label>
+            <div class="progress"><span style="--pct:80%"></span></div>
+          </div>
+          <div class="bar">
+            <label>MongoDB</label>
+            <div class="progress"><span style="--pct:78%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1: StudyNotion -->
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-thumb">
+                <img src="data:image/jpeg;base64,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" 
+                alt="StudyNotion Project Screenshot" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">StudyNotion — Full Stack EdTech</h3>
+                <p class="project-desc">
+                  A MERN-based EdTech platform where instructors create & manage courses and students enroll, watch video content,
+                  and track progress. Integrated JWT auth, role-based access, Razorpay payments, and Cloudinary for media.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>MongoDB</span><span>Express</span><span>Razorpay</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://study-notion-frontend-one-mauve.vercel.app/" target="_blank" rel="noopener" class="btn small primary">Live Demo</a>
+                  <a href="https://github.com/meet20074/Study_Notion" target="_blank" rel="noopener" class="btn small outline">View Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: NeuroCare -->
+          <article class="project-card">
+            <div class="project-card-inner">
+              <div class="project-thumb">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhPyQJY1U-5beLTNL5V4bjMYBKROLMibikuA&s"
+                 alt="NeuroCare Project Screenshot" />
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">NeuroCare — Cognitive Health Platform</h3>
+                <p class="project-desc">
+                  An interactive cognitive assessment platform built with React and Tailwind. Includes secure JWT login, OTP email verification,
+                  scoring logic with results saved to backend APIs.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Tailwind CSS</span><span>NodeJS</span><span>MongoDB</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/meet20074/Neuro_Care" target="_blank" rel="noopener" class="btn small outline">View Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EXPERIENCE / EDUCATION -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <h2 class="section-title">Education & Internships</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <time>2025 — Internship (May 27 – Jul 27)</time>
+            <h4>The LNM Institute of Information Technology — IT / Computers (Software)</h4>
+            <p>Worked on front-end and back-end features: built dynamic web components, integrated APIs, improved performance, used React, Node, MongoDB, Express, Tailwind CSS.</p>
+          </div>
+
+          <div class="timeline-item">
+            <time>2022 — Present</time>
+            <h4>B.Tech. - CCE, LNM Institute of Information Technology</h4>
+            <p>CGPA: 8.06 / 10. Coursework includes DBMS, Computer Networking, Operating Systems, Algorithms.</p>
+          </div>
+
+          <div class="timeline-item">
+            <time>2022</time>
+            <h4>Tree House High School — 12th (GSEB)</h4>
+            <p>Percentage: 76%</p>
+          </div>
+
+          <div class="timeline-item">
+            <time>2020</time>
+            <h4>Sabari Vidyalaya — 10th (GSEB)</h4>
+            <p>Percentage: 83.67%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <ul class="achievements-list">
+          <li><strong>Global LeetCode Contest:</strong> Top 8.1% (1802 max rating) — 500+ problems solved. </li>
+          <li>Participated in college-level Model United Nations (MUN) as delegate.</li>
+          <li>Active in Social Work / NSS activities.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p>If you'd like to collaborate, hire, or chat about a project, send a message below or contact me directly:</p>
+
+          <ul class="contact-cards">
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+917874510710">+91-7874510710</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:22ucc125@lnmiit.ac.in">22ucc125@lnmiit.ac.in</a></li>
+            <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/meet-agrawal-bb5350292" target="_blank">LinkedIn</a></li>
+            <li><i class="fa-brands fa-github"></i> <a href="https://github.com/meet20074" target="_blank">GitHub</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+            <div class="error" id="err-name"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <div class="error" id="err-email"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="How can I help?" required></textarea>
+            <div class="error" id="err-message"></div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <button type="reset" class="btn outline">Reset</button>
+          </div>
+
+          <div id="form-success" class="form-success" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Meet Agrawal. Built with HTML, CSS & Vanilla JS.</p>
+        <p class="small">Resume source: uploaded resume file used to populate site content. :contentReference[oaicite:1]{index=1}</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
